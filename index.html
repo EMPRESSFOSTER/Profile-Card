@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <article class="profile-card" data-testid="test-profile-card">
+            <!-- Avatar Section -->
+            <figure class="profile-card__avatar-figure">
+                <img 
+                    src="profile image.jpeg" 
+                    alt="Profile photo of the user"
+                    class="profile-card__avatar"
+                    data-testid="test-user-avatar"
+                />
+                <figcaption class="sr-only">User profile photo</figcaption>
+            </figure>
+
+            <!-- Header Section with Name and Time -->
+            <header class="profile-card__header">
+                <h2 class="profile-card__name" data-testid="test-user-name">
+                    Antony Grace
+                </h2>
+                <div class="profile-card__time-container">
+                    <span class="profile-card__time-label">Current time:</span>
+                    <span 
+                        class="profile-card__time" 
+                        data-testid="test-user-time"
+                        aria-live="polite"
+                        aria-label="Current time in milliseconds"
+                    >
+                        1634567890123
+                    </span>
+                </div>
+            </header>
+
+            <!-- Bio Section -->
+            <p class="profile-card__bio" data-testid="test-user-bio">
+                Full-stack developer passionate about creating elegant, accessible web experiences. 
+                Lover of clean code, open source, and coffee. Based in Asaba, Delta State,Nigeria.
+            </p>
+
+            <!-- Social Links Section -->
+            <nav class="profile-card__social-nav" aria-label="Social media links">
+                <ul class="profile-card__social-links" data-testid="test-user-social-links">
+                    <li class="profile-card__social-item">
+                        <a 
+                            href="https://x.com/AntonyGrace20" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            class="profile-card__social-link"
+                            data-testid="test-user-social-twitter"
+                            aria-label="Visit our Twitter profile (opens in new window)"
+                        >
+                            Twitter
+                        </a>
+                    </li>
+                    <li class="profile-card__social-item">
+                        <a 
+                            href="https://github.com/EMPRESSFOSTER" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            class="profile-card__social-link"
+                            data-testid="test-user-social-github"
+                            aria-label="Visit our GitHub profile (opens in new window)"
+                        >
+                            GitHub
+                        </a>
+                    </li>
+                    <li class="profile-card__social-item">
+                        <a 
+                            href="https://www.linkedin.com/in/isitua-grace/" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            class="profile-card__social-link"
+                            data-testid="test-user-social-linkedin"
+                            aria-label="Visit our LinkedIn profile (opens in new window)"
+                        >
+                            LinkedIn
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Hobbies Section -->
+            <section class="profile-card__hobbies-section" aria-labelledby="hobbies-heading">
+                <h3 id="hobbies-heading" class="profile-card__section-heading">Hobbies</h3>
+                <ul class="profile-card__hobbies" data-testid="test-user-hobbies">
+                    <li class="profile-card__hobby-item">Research</li>
+                    <li class="profile-card__hobby-item">Hiking</li>
+                    <li class="profile-card__hobby-item">Reading</li>
+                    <li class="profile-card__hobby-item">Board Games</li>
+                </ul>
+            </section>
+
+            <!-- Dislikes Section -->
+            <section class="profile-card__dislikes-section" aria-labelledby="dislikes-heading">
+                <h3 id="dislikes-heading" class="profile-card__section-heading">Dislikes</h3>
+                <ul class="profile-card__dislikes" data-testid="test-user-dislikes">
+                    <li class="profile-card__dislike-item">Slow internet</li>
+                    <li class="profile-card__dislike-item">Cluttered code</li>
+                    <li class="profile-card__dislike-item">Unnecessary meetings</li>
+                </ul>
+            </section>
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
